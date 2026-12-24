@@ -1,0 +1,93 @@
+# INSTAGRAM APP REVIEW & SENTIMENT ANALYSIS
+
+## 1. Project Title
+Instagram App Review & Sentiment Analysis using Python, NLP and Power BI.
+
+## 2. Project Overview
+This project analyzes Instagram app reviews collected from the Google Play Store. Python is used for data collection, cleaning, sentiment analysis and data analysis. Power BI is used to create an interactive dashboard.
+
+## 3. Objectives
+- Collect Instagram app reviews.
+- Clean and prepare review data.
+- Analyze customer sentiment.
+- Identify common negative feedback.
+- Create an interactive Power BI dashboard.
+- Generate business insights and recommendations.
+
+## 4. Technologies Used
+- Python
+- Pandas
+- VADER Sentiment Analysis
+- Matplotlib
+- Power BI
+- Visual Studio Code
+- CSV Dataset
+
+## 5. Project Workflow
+1. Data Collection
+2. Data Cleaning
+3. Sentiment Analysis
+4. Exploratory Data Analysis
+5. Data Visualization
+6. Business Insights and Recommendations
+
+## 6. Dataset Description
+The project uses 100 Instagram app reviews collected from Google Play Store.
+
+The dataset contains review information such as:
+- Review ID
+- Review Content
+- Rating
+- Review Date
+- Cleaned Review Text
+- Sentiment
+
+## 7. Data Cleaning
+- Checked missing values.
+- Checked duplicate review IDs.
+- Removed unnecessary spaces.
+- Converted text into lowercase.
+- Removed URLs.
+- Created a cleaned_content column.
+
+## 8. Sentiment Analysis
+VADER Sentiment Analysis was used to classify reviews into three categories:
+
+- Positive
+- Negative
+- Neutral
+
+Sentiment classification was based on compound scores.
+
+## 9. Data Analysis Results
+Total Reviews: 100
+
+Average Rating: 3.85
+
+Positive Reviews: 64
+
+Negative Reviews: 23
+
+Neutral Reviews: 13
+
+## 10. Power BI Dashboard
+The dashboard includes:
+- Total Reviews KPI
+- Average Rating KPI
+- Sentiment Distribution
+- Rating Distribution
+- Sentiment Slicer
+
+## 11. Business Insights
+The analysis provides an overview of customer opinions about the Instagram application. Negative reviews were also examined to identify possible areas of improvement.
+
+## 12. Business Recommendations
+- Improve login and password recovery.
+- Improve application speed and performance.
+- Improve video loading and playback.
+- Improve account support and recovery.
+
+These are preliminary recommendations based on keyword matching and require further validation.
+
+## 13. Conclusion
+This project demonstrates how Python, NLP and Power BI can be used together to analyze customer reviews, understand sentiment and present business insights through an interactive dashboard.

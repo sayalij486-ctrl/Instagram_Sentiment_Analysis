@@ -1,0 +1,18 @@
+
+INSTAGRAM APP REVIEW ANALYSIS
+BUSINESS INSIGHTS REPORT
+
+Total Reviews: 100
+
+Average Rating: 3.85/5
+
+Positive Reviews: 64 (64.00%)
+
+Negative Reviews: 23 (23.00%)
+
+Neutral Reviews: 13 (13.00%)
+
+Conclusion:
+Most collected reviews are Positive.
+However, Negative reviews should be examined
+to identify user problems and improve the app.
